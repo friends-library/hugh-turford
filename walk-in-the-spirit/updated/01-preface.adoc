@@ -3,7 +3,7 @@
 [.salutation]
 To the Reader:
 
-Most men will acknowledge that the primitive churches to whom Paul wrote his epistles,
+Most men will acknowledge that the primitive churches to whom Paul wrote his epistles
 exceeded in many respects the professors of Christianity in our present age;
 and good grounds they have so to believe.
 For the said apostle, in his epistles, told the Corinthians,
@@ -47,7 +47,7 @@ as we think we are.
 And after conversion they had but little preaching in comparison to what we now have;
 neither were they so plentifully furnished with books as we are.
 
-We cannot conclude that the kingdom of Christ that then appeared in power,
+We cannot conclude that the kingdom of Christ that then appeared in power
 did (as the natural sun sometimes does) show itself in a morning,
 and be seen no more all day; for the kingdom of Christ is an everlasting kingdom,
 and the new covenant that was made with the house of Jacob is an everlasting covenant.
@@ -84,12 +84,12 @@ The Heathen, as well as others,
 were men and women of God`'s creation (all nations being made of one blood),
 and so had in themselves, as everyone has,^
 footnote:[With this statement, Hugh Turford is far from suggesting that every man
-and woman are born of grace, or saved by this heavenly seed or talent.
-Neither he, nor any of the early Friends, were proponents of universal reconciliation.
+and woman is born of grace, or saved by this heavenly seed or talent.
+Neither he nor any of the early Friends were proponents of universal reconciliation.
 However, they did believe that some measure of God`'s grace is offered to all mankind
 in their fallen condition, even before the coming of Christ in the flesh.
 Without such a gift, "`every intent of the thoughts of man`'s heart is only evil
-continually`" (Gen. 6:5). But by it, God "`strives in man,`" (Gen 6:3 Literal Translation)
+continually`" (Gen. 6:5). But by it, God "`strives in man,`" (Gen. 6:3, Literal Translation)
 convicting him of sin, and calling him to the God of righteousness.
 They believed that this was the gift, or "`Seed of the woman`" (Gen. 3:15)
 that was found and followed by Abel, Seth, Enoch, Noah, Abraham, and many others
@@ -131,7 +131,7 @@ And as the darkness (that had eclipsed the brightness of
 the Sun of righteousness in them) came to be removed,
 they grew to have a clear discerning as to what was of God,
 and also what was selfish and so to be denied;
-and turning from every motion that was not of God, the body of sin was put to death,
+and as they turned from every motion that was not of God, the body of sin was put to death,
 their insides became cleansed, and the whole lump became leavened.
 In this way, those who were carnal became spiritual,
 and this made them "`God`'s own special people.`"^
@@ -142,7 +142,7 @@ but if we build on words, and outward services without Spirit and life,
 we can never arise.
 For, as Paul said in another case--that though we speak with the tongues of men and angels,
 but have not love,
-we become as sounding brass or a clanging symbol--so I say in this case,
+we become as sounding brass or a clanging cymbal--so I say in this case,
 that though we hear the preaching of men and angels,
 and live continually under the sound of good words,
 but have no regard to that inward light which discovers the rising of evil motions,
